@@ -63,3 +63,5 @@ print("Enter radius:")
 radius = int(input())
 
 get_area_and_circumference(radius)
+
+# Calculate the slope, x-intercept and y-intercept of y = 2x - 2
